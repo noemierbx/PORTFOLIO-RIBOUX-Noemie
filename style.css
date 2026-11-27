@@ -1,0 +1,530 @@
+/* =========================================
+   RESET & VARIABLES
+   ========================================= */
+:root {
+  --bg-color: #ffffff;
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --text-muted: #888888;
+  --border-color: #e5e5e5;
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --container-width: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 32px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a,
+.nav-brand,
+.nav-cta {
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a.active {
+  opacity: 0.45;
+}
+
+.nav-links a:hover,
+.nav-brand:hover,
+.nav-cta:hover {
+  opacity: 0.5;
+}
+
+/* =========================================
+   HERO MEDIA (INDEX)
+   ========================================= */
+.hero-media {
+  width: 100%;
+  height: 58vh;
+  min-height: 360px;
+  max-height: 620px;
+  overflow: hidden;
+  background-color: #f4f4f4;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =========================================
+   TITRES RÉPÉTÉS (INDEX)
+   ========================================= */
+.hero-titles {
+  padding: 72px 16px 84px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.hero-titles h1,
+.hero-titles .title-repeat {
+  font-size: clamp(2rem, 5.2vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-indent: 0.28em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+/* =========================================
+   EN-TÊTES DE PAGES SECONDAIRES (WORK & ABOUT)
+   ========================================= */
+.page-header {
+  padding: 64px 0 36px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.page-kicker {
+  display: block;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.page-subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  max-width: 540px;
+}
+
+/* =========================================
+   FILTRES (PAGE WORK)
+   ========================================= */
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.filter-btn {
+  background: transparent;
+  border: none;
+  padding: 4px 0;
+  font-family: var(--font-main);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+  color: var(--text-primary);
+}
+
+.filter-btn.active {
+  color: var(--text-primary);
+  border-bottom-color: var(--text-primary);
+}
+
+.project-card.is-hidden {
+  display: none;
+}
+
+/* =========================================
+   SECTION VALEURS (4 COLONNES)
+   ========================================= */
+.values-section {
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  padding: 40px 0 56px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.value-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.value-label {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.value-item h2 {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  max-width: 190px;
+}
+
+.value-item p {
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+/* =========================================
+   PAGE À PROPOS (ABOUT)
+   ========================================= */
+.about-hero {
+  padding: 56px 0 72px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about-title-col h1 {
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.about-lead {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  max-width: 480px;
+}
+
+.about-body {
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 480px;
+}
+
+.about-image-frame {
+  width: 100%;
+  aspect-ratio: 4 / 4.7;
+  overflow: hidden;
+  background-color: #f4f4f4;
+}
+
+.about-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-hero + .values-section {
+  border-top: none;
+}
+
+.capabilities-section {
+  padding: 56px 0 80px;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+}
+
+.cap-col h3 {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.cap-col ul {
+  list-style: none;
+}
+
+.cap-col li {
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--text-primary);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* =========================================
+   GRILLE PORTFOLIO (3 COLONNES)
+   ========================================= */
+.portfolio-section {
+  padding: 72px 0 96px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 48px;
+  row-gap: 44px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.project-image {
+  width: 100%;
+  aspect-ratio: 4 / 4.7;
+  overflow: hidden;
+  background-color: #f4f4f4;
+  margin-bottom: 10px;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.03);
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-title {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.project-year {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+  border-top: 1px solid var(--border-color);
+  padding: 36px 0 96px;
+}
+
+.footer-tag {
+  display: block;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 48px;
+}
+
+.footer-center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-headline {
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.footer-cta {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--text-primary);
+  padding-bottom: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.footer-cta:hover {
+  opacity: 0.5;
+}
+
+/* =========================================
+   RESPONSIVE (TABLETTE & MOBILE)
+   ========================================= */
+@media (max-width: 960px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 24px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 28px;
+    row-gap: 36px;
+  }
+
+  .about-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .about-image-frame {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .hero-media {
+    height: 42vh;
+    min-height: 260px;
+  }
+
+  .hero-titles {
+    padding: 48px 16px 56px;
+    gap: 12px;
+  }
+
+  .hero-titles h1,
+  .hero-titles .title-repeat {
+    letter-spacing: 0.2em;
+    text-indent: 0.2em;
+  }
+
+  .page-header h1,
+  .about-title-col h1 {
+    letter-spacing: 0.14em;
+  }
+
+  .values-grid,
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .value-item h2 {
+    max-width: 100%;
+  }
+
+  .portfolio-section {
+    padding: 48px 0 64px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+
+  .site-footer {
+    padding: 28px 0 64px;
+  }
+
+  .footer-tag {
+    margin-bottom: 32px;
+  }
+}

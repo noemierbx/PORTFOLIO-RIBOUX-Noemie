@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — STUDIO.RBX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE / NAVIGATION -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">STUDIO.RBX</a>
+    
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html#work">WORK</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+
+    <a href="contact.html" class="nav-cta">BOOK A CALL</a>
+  </header>
+
+  <main>
+    <!-- EN-TÊTE CONTACT -->
+    <section class="page-header">
+      <div class="container">
+        <span class="page-kicker">CONTACT</span>
+        <h1>PARLONS DE VOTRE PROJET</h1>
+        <p class="page-subtitle">Une idée de projet, une question ? Discutons-en ensemble.</p>
+      </div>
+    </section>
+
+    <!-- CONTENU CONTACT -->
+    <section class="capabilities-section">
+      <div class="container">
+        <div class="cap-col" style="max-width: 640px;">
+          <h3>MESSAGE DIRECT</h3>
+          <form action="#" method="post" style="display: flex; flex-direction: column; gap: 20px;">
+            <div>
+              <label for="name" class="value-label" style="display: block; margin-bottom: 8px;">NOM</label>
+              <input id="name" name="name" type="text" placeholder="Votre nom" required style="width: 100%; padding: 10px 0; border: none; border-bottom: 1px solid var(--border-color); background: transparent; font-family: var(--font-main); font-size: 12px; color: var(--text-primary); outline: none;">
+            </div>
+
+            <div>
+              <label for="email" class="value-label" style="display: block; margin-bottom: 8px;">EMAIL</label>
+              <input id="email" name="email" type="email" placeholder="vous@exemple.com" required style="width: 100%; padding: 10px 0; border: none; border-bottom: 1px solid var(--border-color); background: transparent; font-family: var(--font-main); font-size: 12px; color: var(--text-primary); outline: none;">
+            </div>
+
+            <div>
+              <label for="message" class="value-label" style="display: block; margin-bottom: 8px;">MESSAGE</label>
+              <textarea id="message" name="message" rows="4" placeholder="Parlez-moi de votre idée ou posez votre question..." required style="width: 100%; padding: 10px 0; border: none; border-bottom: 1px solid var(--border-color); background: transparent; font-family: var(--font-main); font-size: 12px; color: var(--text-primary); outline: none; resize: vertical;"></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="footer-cta" style="background: transparent; border-top: none; border-left: none; border-right: none; cursor: pointer; font-family: var(--font-main);">
+                Envoyer le message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE / CTA FINAL -->
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-tag">HEY YOU,</span>
+      <div class="footer-center">
+        <p class="footer-headline">NEW TOOLS. SAME STANDARDS.</p>
+        <a href="index.html" class="footer-cta">Retour à l'accueil</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
